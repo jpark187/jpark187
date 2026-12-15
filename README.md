@@ -16,8 +16,8 @@ I'm drawn to problems where data and AI can surface something that wasn't visibl
 
 ## Experience
 
-**UChicago Biological Sciences Division — Graduate Student Researcher** *(March 2026 – Present)*
-Developing a multimodal AI vision model that takes radiology and pathology images of prostates to grade the severity of the cancer in a given tumor.
+**UChicago Biological Sciences Division — Graduate Student Researcher** *(March 2026 – December 2026)*
+DevelopedA teacher–student framework that uses whole-mount pathology during training to estimate the Gleason grade of prostate cancer lesions from MRI alone, developed with UChicago Medicine as an MS in Applied Data Science capstone at the University of Chicago. The pipeline matches MRI lesions to pathology-reported tumors, encodes 4.7 million tissue tiles with a prostate pathology foundation model, and evaluates distillation against MRI-only baselines with patient-grouped cross-validation. Presented the framework in the 2026 Capstone Showcase and won Best in Show Award.
 
 **Ankura — eDiscovery Risk Advisory Intern** *(June 2026 – August 2026)*
 Contributed to the testing and development of AI tools for eDiscovery workflows. Translated external client requests into internal workflow improvements and presented process redesigns to senior leadership.
