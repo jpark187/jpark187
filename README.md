@@ -3,7 +3,7 @@
 ### MS in Applied Data Science, University of Chicago — Data Scientist | AI Engineer | Machine Learning & LLMs
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-jacob--dae--il--park-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/jacob-dae-il-park)
-[![Email](https://img.shields.io/badge/Email-jpark187@uchicago.edu-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jpark187@uchicago.edu)
+[![Email](https://img.shields.io/badge/Email-jacobpark91@gmail.com-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:jpark187@uchicago.edu)
 ![UChicago](https://img.shields.io/badge/MS%20Applied%20Data%20Science-University%20of%20Chicago-800000?style=for-the-badge)
 ![Location](https://img.shields.io/badge/Chicago%2C%20IL-424242?style=for-the-badge&logo=googlemaps&logoColor=white)
 ![Open to Work](https://img.shields.io/badge/Open%20to%20Opportunities-2EA043?style=for-the-badge)
