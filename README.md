@@ -8,7 +8,7 @@
 ![Location](https://img.shields.io/badge/Chicago%2C%20IL-424242?style=for-the-badge&logo=googlemaps&logoColor=white)
 ![Open to Work](https://img.shields.io/badge/Open%20to%20Opportunities-2EA043?style=for-the-badge)
 
-Committed to using data science and AI to positively impact communities and individuals. I bring a strong statistical foundation from a BS in Statistics & Financial Economics at the University of Rochester, and I'm currently deepening that with an MS in Applied Data Science at the University of Chicago (GPA: 3.96). My experience spans risk advisory, environmental research, enterprise data science, and academic research — building everything from AI eDiscovery tools and supply chain simulators to RAG pipelines, NLP sentiment models, and multimodal medical AI systems.
+Committed to using data science and AI to positively impact communities and individuals. I bring a strong statistical foundation from a BS in Statistics & Financial Economics at the University of Rochester, and I'm currently deepening that with an MS in Applied Data Science at the University of Chicago (GPA: 3.98). My experience spans risk advisory, environmental research, enterprise data science, and academic research — building everything from AI eDiscovery tools and supply chain simulators to RAG pipelines, NLP sentiment models, and multimodal medical AI systems.
 
 I'm drawn to problems where data and AI can surface something that wasn't visible before — whether that's identifying which industries are most exposed to AI disruption, quantifying supply chain inefficiencies worth millions, or building a multimodal virtual biopsy system that predicts prostate cancer aggressiveness from MRI alone.
 
