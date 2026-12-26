@@ -17,7 +17,7 @@ I'm drawn to problems where data and AI can surface something that wasn't visibl
 ## Experience
 
 **UChicago Biological Sciences Division — Graduate Student Researcher** *(March 2026 – December 2026)*
-DevelopedA teacher–student framework that uses whole-mount pathology during training to estimate the Gleason grade of prostate cancer lesions from MRI alone, developed with UChicago Medicine as an MS in Applied Data Science capstone at the University of Chicago. The pipeline matches MRI lesions to pathology-reported tumors, encodes 4.7 million tissue tiles with a prostate pathology foundation model, and evaluates distillation against MRI-only baselines with patient-grouped cross-validation. Presented the framework in the 2026 Capstone Showcase and won Best in Show Award.
+Developed a teacher–student framework that uses whole-mount pathology during training to estimate the Gleason grade of prostate cancer lesions from MRI alone, developed with UChicago Medicine as an MS in Applied Data Science capstone at the University of Chicago. The pipeline matches MRI lesions to pathology-reported tumors, encodes 4.7 million tissue tiles with a prostate pathology foundation model, and evaluates distillation against MRI-only baselines with patient-grouped cross-validation. Presented the framework in the 2026 Capstone Showcase and won Best in Show Award.
 
 **Ankura — eDiscovery Risk Advisory Intern** *(June 2026 – August 2026)*
 Contributed to the testing and development of AI tools for eDiscovery workflows. Translated external client requests into internal workflow improvements and presented process redesigns to senior leadership.
@@ -36,7 +36,7 @@ Provided individualized academic support to K-12 students across a broad range o
 ## Selected Projects
 
 **[Multimodal HM-MRI & Pathology Learning for Prostate Cancer](https://github.com/jpark187)** *(UChicago Capstone)*
-A pathology-guided virtual biopsy framework that trains on paired Hybrid Multidimensional MRI and histopathology data, then deploys on MRI alone at inference. The system predicts cancer presence, lesion-level Gleason Grade Group, and identifies the dominant tumor driving treatment — mimicking what a radiologist and pathologist together would tell a urologist. Built with a teacher–student distillation architecture (QLoRA) over a ~500-patient UChicago cohort.
+A pathology-guided virtual biopsy framework that trains on paired Hybrid Multidimensional MRI (HM-MRI) and whole-mount pathology, then grades prostate cancer lesions from MRI alone at inference. A teacher model combines pathology features from the HistoEncoder foundation model with HM-MRI, and a student model learns from the teacher's predictions using MRI only, estimating each radiologist-identified lesion's Gleason class (3+3 or lower, 3+4, 4+3, 4+4 or higher). Developed with UChicago Medicine on 53 prostatectomy patients (111 lesions), with patient-grouped cross-validation against MRI-only baselines.
 
 **[AI Sentiment Analysis — 200K News Articles](https://github.com/jpark187/Natural-Language-Processing-Project)**
 Analyzed a corpus of 200,000 news articles on AI and data science to identify which industries and firms face the greatest AI exposure, by what means, and what drives successful adoption. Pipeline included article filtering, topic modeling, entity extraction, and a custom sentiment analysis model.
